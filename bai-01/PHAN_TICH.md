@@ -12,7 +12,9 @@
 
 ## 2. Luồng chương trình
 Khởi tạo danh sách từ make_orders().
+
 Vòng lặp: in menu cho đến khi người dùng chọn (5) thoát 
+
     Chọn 1: in ra danh sách đơn và tổng tiền thu hộ
 
     Chọn 2: 
