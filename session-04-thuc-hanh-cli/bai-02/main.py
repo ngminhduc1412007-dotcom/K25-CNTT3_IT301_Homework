@@ -61,11 +61,11 @@ def main():
                 print(f"Lỗi: {error}")
 
         elif choice == "5":
-            print("Cảm ơn quý khách đã sử dụng dịch vụ!")
+            print("Cảm ơn quý khách đã sử dụng dịch vụ Techcombank!")
             break
 
         else:
-            print("Lựa chọn không hợp lệ, vui lòng chọn lại 1 - 5")
+            print("Lựa chọn không hợp lệ, vui lòng nhập số từ 1 đến 5.")
 
 
 if __name__ == "__main__":
